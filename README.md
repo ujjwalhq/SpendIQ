@@ -143,8 +143,8 @@ JWT_SECRET=your_jwt_secret_key_here
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/spendiq.git
-   cd spendiq
+   git clone https://github.com/ujjwalhq/SpendIQ.git
+   cd SpendIQ
    ```
 
 2. **Install dependencies**:
