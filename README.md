@@ -73,6 +73,9 @@ Traditional expense trackers force users through multi-step forms (amount, date,
 ### 💡 AI Intelligence & Spending Insights
 ![SpendIQ AI Insights](docs/screenshots/ai_insights.png)
 
+### 📁 Transaction Records & Management
+![SpendIQ Transaction Records](docs/screenshots/records_page.png)
+
 ### 🔐 Authentication & Onboarding
 ![SpendIQ Signup Page](docs/screenshots/signup_page.png)
 
