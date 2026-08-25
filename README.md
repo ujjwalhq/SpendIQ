@@ -59,6 +59,25 @@ Traditional expense trackers force users through multi-step forms (amount, date,
 
 ---
 
+## 🖼️ Application Screenshots
+
+### 🏠 Landing Page
+![SpendIQ Landing Page](docs/screenshots/landing_page.png)
+
+### 💬 Conversational AI Expense Parser
+![SpendIQ AI Chat Interface](docs/screenshots/ai_chat.png)
+
+### 📊 Interactive Financial Dashboard
+![SpendIQ Dashboard](docs/screenshots/dashboard.png)
+
+### 💡 AI Intelligence & Spending Insights
+![SpendIQ AI Insights](docs/screenshots/ai_insights.png)
+
+### 🔐 Authentication & Onboarding
+![SpendIQ Signup Page](docs/screenshots/signup_page.png)
+
+---
+
 ## 🧠 Key Engineering Highlights
 
 - **Hybrid Expense Parsing**: Combines local, high-speed Regex rule matching for common inputs with Google Gemini AI fallback for complex natural language queries.
